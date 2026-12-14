@@ -1,0 +1,6 @@
+{
+  "name": "Seaway Falak",
+  "description": "Qur'an Surah & 99 Names daily/yearly cycles with Abjad calculation, Planetary Day & Hour rulers, and Sidereal Lunar Mansions by Seaway technology.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
